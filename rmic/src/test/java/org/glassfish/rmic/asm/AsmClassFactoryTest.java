@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025, 2026 Contributors to the Eclipse Foundation
+ * Copyright (c) 2025, 2027 Contributors to the Eclipse Foundation
  * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -40,6 +40,6 @@ public class AsmClassFactoryTest extends ClassDefinitionFactoryTest {
 
     @Test
     public void canRetrieveLatestSupportedClassVersion() {
-        assertThat(AsmClassFactory.getLatestClassVersion(), equalTo(Opcodes.V27));
+        assertThat(AsmClassFactory.getLatestClassVersion(), equalTo(Opcodes.V28));
     }
 }
