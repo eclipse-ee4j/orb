@@ -25,7 +25,7 @@
     <parent>
         <groupId>org.eclipse.ee4j</groupId>
         <artifactId>project</artifactId>
-        <version>2.0.5</version>
+        <version>2.0.6</version>
         <relativePath />
     </parent>
 
@@ -108,7 +108,7 @@
         <maven.compiler.release>11</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <sonar.dynamicAnalysis>false</sonar.dynamicAnalysis>
-        <asm.version>9.10.1</asm.version>
+        <asm.version>9.11.1</asm.version>
         <pfl-version>5.1.1</pfl-version>
         <gmbal-version>4.1.2</gmbal-version>
     </properties>
@@ -296,7 +296,7 @@
                 </plugin>
                 <plugin>
                     <artifactId>maven-surefire-plugin</artifactId>
-                    <version>3.6.0</version>
+                    <version>3.7.0</version>
                 </plugin>
                 <plugin>
                     <artifactId>maven-jar-plugin</artifactId>
@@ -394,7 +394,7 @@
                 </plugin>
                 <plugin>
                     <artifactId>maven-enforcer-plugin</artifactId>
-                    <version>3.6.3</version>
+                    <version>3.8.0</version>
                 </plugin>
                 <plugin>
                     <artifactId>maven-gpg-plugin</artifactId>
@@ -402,7 +402,7 @@
                 </plugin>
                 <plugin>
                      <artifactId>maven-source-plugin</artifactId>
-                     <version>3.4.0</version>
+                     <version>3.5.0</version>
                 </plugin>
                 <plugin>
                      <artifactId>maven-javadoc-plugin</artifactId>
@@ -415,7 +415,7 @@
                 <plugin>
                   <groupId>org.jacoco</groupId>
                   <artifactId>jacoco-maven-plugin</artifactId>
-                  <version>0.8.15</version>
+                  <version>0.8.16</version>
                   <executions>
                     <execution>
                       <id>coverage-initialize</id>
@@ -449,7 +449,7 @@
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>build-helper-maven-plugin</artifactId>
-                    <version>3.6.2</version>
+                    <version>3.9.0</version>
                 </plugin>
             </plugins>
         </pluginManagement>
